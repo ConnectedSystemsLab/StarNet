@@ -54,9 +54,9 @@ Summary of functions:
 
 The following contains our dataset measuremed globally using the above tool. The cleaned datasets for each are dataset_tp_sat.pkl in each folder for model training purpose below.
 
-US measurement: [link](https://uillinoisedu-my.sharepoint.com/:f:/g/personal/zikunliu_illinois_edu/IgBaSUJKNIjlQI6KeF1tWc6-AZMwiOlyueqSY4KzOYsVEfw?e=pD0Ix8)
-Germany measurement: [link](https://uillinoisedu-my.sharepoint.com/:f:/g/personal/zikunliu_illinois_edu/IgBfbwMBpJDTSqbqvty7kK52AalnjRwNyiW-Xomy-iUD01A?e=ycoFNf)
-Canada measurement: [link](https://uillinoisedu-my.sharepoint.com/:f:/g/personal/zikunliu_illinois_edu/IgDD3A4WdkPjQ4ME-CCIpk0GAfO40d2gSYm2k5skQMJVf-E?e=6eekvm)
+US measurement: [link](https://drive.google.com/drive/folders/1PgF0NWyYrmisxHh_KIK4e5l8fMbfsdQ9?usp=sharing)
+Germany measurement: [link](https://drive.google.com/drive/folders/1-fyx8npB2Qht86M4mKFm_GUcmWBHpJRL?usp=sharing)
+Canada measurement: [link](https://drive.google.com/drive/folders/1beXjX7uakVVin-NWgIUfCy4JyPjcHY-j?usp=sharing)
 
 
 ---
